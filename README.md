@@ -14,7 +14,7 @@ category, ordered from first build to production work.
 | [`01_how-to-start/`](./01_how-to-start) | Beginner | Your first build — Hello World, environment sanity checks |
 | [`02_basic/`](./02_basic) | Basic | Board bring-up, devicetree overlays, threads, WS2812 LEDs |
 | [`03_intermediate/`](./03_intermediate) | Intermediate | Devicetree internals, BLE, I²C sensors, Kconfig, power, driver authoring |
-| [`04_real-product/`](./04_real-product) | Advanced | Custom boards, watchdog, real-product concerns |
+| [`04_advanced/`](./04_advanced) | Advanced | Custom boards, watchdog, shell, real-product concerns |
 
 ## Requirements
 
