@@ -3,6 +3,9 @@ build/
 build_*/
 twister-out*/
 
+# pytest harness (twister) artifacts
+.pytest_cache/
+
 # Editor / OS
 .DS_Store
 .vscode/
